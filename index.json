@@ -56,17 +56,17 @@
   {
     "name": "Aniyomi: Animein",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.animein",
-    "apk": "aniyomi-id.animein-v16.3.apk",
+    "apk": "aniyomi-id.animein-v16.4.apk",
     "lang": "id",
-    "code": 3,
-    "version": "16.3",
+    "code": 4,
+    "version": "16.4",
     "nsfw": 0,
     "sources": [
       {
         "name": "Animein",
         "lang": "id",
         "id": "8225858516041054533",
-        "baseUrl": "https://animeinweb.com",
+        "baseUrl": "https://xyz-api.animein.net",
         "versionId": 1
       }
     ]
